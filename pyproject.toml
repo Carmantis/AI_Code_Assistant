@@ -1,0 +1,14 @@
+[project]
+name = "ai-code-assist"
+version = "0.1.0"
+description = "Ai assistant"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.116.1",
+    "httpx>=0.28.1",
+    "pydantic>=2.11.7",
+    "streamlit>=1.49.1",
+    "tenacity>=9.1.2",
+    "uvicorn>=0.35.0",
+]
