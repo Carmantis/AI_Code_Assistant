@@ -1,6 +1,6 @@
 # AI Code Assistant
 
-An intelligent code documentation and test generation tool powered by Large Language Models and microservice architecture.
+A locally run, intelligent tool for code documentation and test generation, powered by large language models and microservices architecture.
 
 ## Overview
 
@@ -267,7 +267,7 @@ docker-compose down -v
 
 ## License
 
-This project is available for portfolio and educational purposes.
+This project is available for educational purposes.
 
 ## Contact
 
@@ -275,4 +275,4 @@ For questions or feedback, please open an issue on GitHub.
 
 ---
 
-**Note:** This application requires significant computational resources for LLM inference. GPU acceleration is recommended for optimal performance.
+**Note:** This application requires significant computational resources for LLM inference. GPU acceleration is recommended for optimal performance. Please ensure your system meets the necessary requirements before deployment. Qwen2.5-coder model recommends at least 8GB of VRAM for the 3B model.
